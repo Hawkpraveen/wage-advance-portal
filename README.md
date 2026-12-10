@@ -3,6 +3,15 @@
 
 A full-stack application for earned wage access. Users can upload bank transactions, detect their recurring payroll, request an advance based on their earned wages, and simulate repayment.
 
+
+## Live Demo
+
+- Application: https://wage-advance.netlify.app
+- Backend API: https://wage-advance-portal.onrender.com
+
+The backend is hosted on Render's free tier, so the initial request may take longer after a period of inactivity.
+
+
 ## Tech Stack
 
 - Frontend: React, TypeScript, Vite, Tailwind CSS

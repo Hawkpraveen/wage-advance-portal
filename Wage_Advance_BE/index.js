@@ -24,6 +24,7 @@ app.use(
       "http://localhost:8000",
       "http://localhost:8001",
       "http://localhost:5173",
+      process.env.FRONTEND_URL,
     ],
   })
 );
